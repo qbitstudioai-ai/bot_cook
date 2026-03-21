@@ -1,0 +1,62 @@
+{
+  "8551799817": {
+    "first_seen": "2026-03-21T02:48:13.446459+00:00",
+    "last_seen": "2026-03-21T03:08:51.179048+00:00",
+    "subscribed_to_facts": true,
+    "blocked": false,
+    "username": "Chursin_Pavel",
+    "first_name": "Павел",
+    "last_fact_sent": null,
+    "admin_mode": true
+  },
+  "5394291026": {
+    "first_seen": "2026-03-21T02:49:05.562729+00:00",
+    "last_seen": "2026-03-21T09:09:45.981038+00:00",
+    "subscribed_to_facts": true,
+    "blocked": false,
+    "username": "SkoRpioN1785",
+    "first_name": "SkoRpioN",
+    "last_fact_sent": null,
+    "admin_mode": false
+  },
+  "418795212": {
+    "first_seen": "2026-03-21T03:58:37.868885+00:00",
+    "last_seen": "2026-03-21T03:58:37.868885+00:00",
+    "subscribed_to_facts": true,
+    "blocked": false,
+    "username": "La4ox",
+    "first_name": "Anastasia",
+    "last_fact_sent": null,
+    "admin_mode": false
+  },
+  "213296797": {
+    "first_seen": "2026-03-21T04:45:25.777997+00:00",
+    "last_seen": "2026-03-21T04:45:25.777997+00:00",
+    "subscribed_to_facts": true,
+    "blocked": false,
+    "username": "Citron99",
+    "first_name": "A",
+    "last_fact_sent": null,
+    "admin_mode": false
+  },
+  "1272241388": {
+    "first_seen": "2026-03-21T05:17:30.965097+00:00",
+    "last_seen": "2026-03-21T05:20:34.081883+00:00",
+    "subscribed_to_facts": true,
+    "blocked": false,
+    "username": "Cook_qbit_bot",
+    "first_name": "Cook.qbit",
+    "last_fact_sent": null,
+    "admin_mode": false
+  },
+  "1508575660": {
+    "first_seen": "2026-03-21T06:04:37.107508+00:00",
+    "last_seen": "2026-03-21T06:08:34.818461+00:00",
+    "subscribed_to_facts": true,
+    "blocked": false,
+    "username": "Cook_qbit_bot",
+    "first_name": "Cook.qbit",
+    "last_fact_sent": null,
+    "admin_mode": false
+  }
+}

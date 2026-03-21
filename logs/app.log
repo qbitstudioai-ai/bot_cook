@@ -1,0 +1,329 @@
+2026-03-21 02:47:57 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 02:47:57 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 02:47:57 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 02:47:57 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 02:47:57 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 02:47:57 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 02:47:58 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 02:48:19 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 02:48:19 | INFO | aiogram.event | Update id=512630607 is handled. Duration 6109 ms by bot id=8420969631
+2026-03-21 02:48:36 | INFO | aiogram.event | Update id=512630608 is handled. Duration 390 ms by bot id=8420969631
+2026-03-21 02:49:05 | INFO | aiogram.event | Update id=512630609 is handled. Duration 359 ms by bot id=8420969631
+2026-03-21 02:49:11 | INFO | aiogram.event | Update id=512630610 is handled. Duration 250 ms by bot id=8420969631
+2026-03-21 02:49:23 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 02:49:23 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 02:58:34 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 02:58:34 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 02:58:34 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 02:58:34 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 02:58:34 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 02:58:34 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 02:58:45 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 03:00:26 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 03:00:26 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 03:00:26 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 03:00:26 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 03:00:26 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 03:00:27 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 03:00:27 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 03:00:27 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:00:46 | INFO | aiogram.event | Update id=512630612 is handled. Duration 390 ms by bot id=8420969631
+2026-03-21 03:00:55 | INFO | aiogram.event | Update id=512630613 is handled. Duration 109 ms by bot id=8420969631
+2026-03-21 03:01:37 | INFO | aiogram.event | Update id=512630614 is handled. Duration 375 ms by bot id=8420969631
+2026-03-21 03:01:40 | INFO | aiogram.event | Update id=512630615 is handled. Duration 109 ms by bot id=8420969631
+2026-03-21 03:01:49 | INFO | aiogram.event | Update id=512630616 is handled. Duration 94 ms by bot id=8420969631
+2026-03-21 03:02:18 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:02:55 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 03:02:58 | INFO | aiogram.event | Update id=512630617 is handled. Duration 50062 ms by bot id=8420969631
+2026-03-21 03:03:47 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-03-21 03:03:57 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:04:33 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 03:04:35 | INFO | aiogram.event | Update id=512630618 is handled. Duration 52390 ms by bot id=8420969631
+2026-03-21 03:06:30 | INFO | aiogram.event | Update id=512630619 is not handled. Duration 0 ms by bot id=8420969631
+2026-03-21 03:06:46 | INFO | aiogram.event | Update id=512630620 is handled. Duration 405 ms by bot id=8420969631
+2026-03-21 03:06:49 | INFO | src.telegram.handlers | Admin mode ON uid=8551799817 (reply keyboard)
+2026-03-21 03:06:49 | INFO | aiogram.event | Update id=512630621 is handled. Duration 140 ms by bot id=8420969631
+2026-03-21 03:07:06 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:07:06 | INFO | src.llm.admin_router | admin_tool safe name=admin_stats_today args={}
+2026-03-21 03:07:07 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:07:07 | INFO | aiogram.event | Update id=512630622 is handled. Duration 4030 ms by bot id=8420969631
+2026-03-21 03:07:52 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:07:52 | INFO | src.llm.admin_router | admin_tool safe name=admin_users_count args={}
+2026-03-21 03:07:54 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:07:54 | INFO | aiogram.event | Update id=512630623 is handled. Duration 2844 ms by bot id=8420969631
+2026-03-21 03:08:04 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:08:04 | INFO | aiogram.event | Update id=512630624 is handled. Duration 2577 ms by bot id=8420969631
+2026-03-21 03:08:20 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:08:20 | INFO | src.llm.admin_router | admin_tool safe name=admin_users_count args={}
+2026-03-21 03:08:21 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:08:21 | INFO | aiogram.event | Update id=512630625 is handled. Duration 2515 ms by bot id=8420969631
+2026-03-21 03:08:53 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:08:53 | INFO | src.llm.admin_router | admin_tool safe name=admin_stats_today args={}
+2026-03-21 03:08:54 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:08:54 | INFO | aiogram.event | Update id=512630626 is handled. Duration 3561 ms by bot id=8420969631
+2026-03-21 03:14:44 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 03:14:45 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:15:04 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 03:15:04 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 03:15:04 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 03:15:04 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 03:15:04 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 03:15:05 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 03:15:05 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 03:15:05 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:15:22 | INFO | aiogram.event | Update id=512630627 is handled. Duration 391 ms by bot id=8420969631
+2026-03-21 03:15:23 | INFO | aiogram.event | Update id=512630628 is handled. Duration 94 ms by bot id=8420969631
+2026-03-21 03:15:36 | ERROR | src.telegram.handlers | chat_reply
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\bot_cook\src\telegram\handlers.py", line 351, in process_user_text
+    reply, buttons = await chat_reply(
+                           ^^^^^^^^^^^
+TypeError: chat_reply() got an unexpected keyword argument 'user_first_name'
+2026-03-21 03:15:36 | INFO | aiogram.event | Update id=512630629 is handled. Duration 344 ms by bot id=8420969631
+2026-03-21 03:16:12 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 03:16:12 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:16:35 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 03:16:35 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 03:16:35 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 03:16:35 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 03:16:35 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 03:16:36 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 03:16:36 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 03:16:36 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:16:40 | INFO | aiogram.event | Update id=512630630 is handled. Duration 405 ms by bot id=8420969631
+2026-03-21 03:16:41 | INFO | aiogram.event | Update id=512630631 is handled. Duration 108 ms by bot id=8420969631
+2026-03-21 03:17:03 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:17:39 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 03:17:41 | INFO | aiogram.event | Update id=512630632 is handled. Duration 49344 ms by bot id=8420969631
+2026-03-21 03:20:04 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:20:04 | INFO | aiogram.event | Update id=512630633 is handled. Duration 2797 ms by bot id=8420969631
+2026-03-21 03:25:24 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 03:25:24 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:27:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 03:27:49 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 03:27:49 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 03:27:49 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 03:27:49 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 03:27:49 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 03:27:49 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 03:27:49 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:28:42 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:29:26 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 03:29:28 | INFO | aiogram.event | Update id=512630634 is handled. Duration 64500 ms by bot id=8420969631
+2026-03-21 03:30:27 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 03:30:27 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:32:34 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 03:32:34 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 03:32:34 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 03:32:34 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 03:32:34 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 03:32:35 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 03:32:35 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 03:32:35 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:33:15 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:33:51 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 03:34:13 | ERROR | src.telegram.handlers | image main
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\connector.py", line 1109, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 122, in start_connection
+    raise first_exception
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 73, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 846, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 633, in finish_connect
+    ov.getresult()
+OSError: [WinError 121] Превышен таймаут семафора
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 181, in make_request
+    async with session.post(
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\client.py", line 1360, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\client.py", line 663, in _request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\connector.py", line 538, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\connector.py", line 1050, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\connector.py", line 1384, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\connector.py", line 1353, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiohttp\connector.py", line 1124, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\bot_cook\src\telegram\handlers.py", line 279, in _send_recipe_images_if_needed
+    await bot.send_photo(
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiogram\client\bot.py", line 3034, in send_photo
+    return await self(call, request_timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiogram\client\bot.py", line 494, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\bot_cook\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 188, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-03-21 03:34:13 | INFO | aiogram.event | Update id=512630635 is handled. Duration 74265 ms by bot id=8420969631
+2026-03-21 03:34:29 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-03-21 03:34:29 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 03:34:40 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8420969631)
+2026-03-21 03:35:19 | INFO | aiogram.event | Update id=512630636 is handled. Duration 687 ms by bot id=8420969631
+2026-03-21 03:35:22 | INFO | aiogram.event | Update id=512630637 is handled. Duration 109 ms by bot id=8420969631
+2026-03-21 03:36:06 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 03:36:06 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:36:46 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 03:36:46 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 03:36:46 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 03:36:46 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 03:36:46 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 03:36:47 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 03:36:47 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 03:36:47 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 03:39:30 | INFO | aiogram.event | Update id=512630638 is handled. Duration 391 ms by bot id=8420969631
+2026-03-21 03:39:33 | INFO | aiogram.event | Update id=512630639 is handled. Duration 109 ms by bot id=8420969631
+2026-03-21 03:40:13 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 03:40:49 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 03:41:08 | INFO | aiogram.event | Update id=512630640 is handled. Duration 67234 ms by bot id=8420969631
+2026-03-21 03:58:38 | INFO | aiogram.event | Update id=512630641 is handled. Duration 391 ms by bot id=8420969631
+2026-03-21 03:58:43 | INFO | aiogram.event | Update id=512630642 is handled. Duration 391 ms by bot id=8420969631
+2026-03-21 04:45:26 | INFO | aiogram.event | Update id=512630643 is handled. Duration 391 ms by bot id=8420969631
+2026-03-21 04:45:32 | INFO | aiogram.event | Update id=512630644 is handled. Duration 93 ms by bot id=8420969631
+2026-03-21 04:46:52 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-21 04:46:52 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 04:47:03 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8420969631)
+2026-03-21 04:58:23 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-21 04:58:23 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 04:58:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-03-21 04:58:45 | WARNING | aiogram.dispatcher | Sleep for 1.135592 seconds and try again... (tryings = 1, bot id = 8420969631)
+2026-03-21 04:58:56 | INFO | aiogram.dispatcher | Connection established (tryings = 2, bot id = 8420969631)
+2026-03-21 05:01:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-21 05:01:06 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 05:01:18 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8420969631)
+2026-03-21 05:05:43 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 05:05:44 | INFO | aiogram.event | Update id=512630645 is handled. Duration 3484 ms by bot id=8420969631
+2026-03-21 05:06:35 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 05:07:13 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 05:07:15 | INFO | aiogram.event | Update id=512630646 is handled. Duration 53108 ms by bot id=8420969631
+2026-03-21 05:17:31 | INFO | aiogram.event | Update id=512630647 is handled. Duration 422 ms by bot id=8420969631
+2026-03-21 05:17:54 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 05:18:09 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 05:18:11 | INFO | aiogram.event | Update id=512630648 is handled. Duration 27765 ms by bot id=8420969631
+2026-03-21 05:19:11 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 05:19:44 | INFO | aiogram.event | Update id=512630650 is handled. Duration 452 ms by bot id=8420969631
+2026-03-21 05:19:48 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 05:19:50 | INFO | aiogram.event | Update id=512630649 is handled. Duration 49859 ms by bot id=8420969631
+2026-03-21 05:19:53 | INFO | aiogram.event | Update id=512630651 is handled. Duration 172 ms by bot id=8420969631
+2026-03-21 05:19:54 | INFO | aiogram.event | Update id=512630652 is handled. Duration 94 ms by bot id=8420969631
+2026-03-21 05:20:16 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 05:20:17 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 05:20:17 | INFO | aiogram.event | Update id=512630654 is handled. Duration 3811 ms by bot id=8420969631
+2026-03-21 05:20:38 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 05:20:39 | INFO | aiogram.event | Update id=512630655 is handled. Duration 5281 ms by bot id=8420969631
+2026-03-21 05:20:54 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 05:20:56 | INFO | aiogram.event | Update id=512630653 is handled. Duration 49905 ms by bot id=8420969631
+2026-03-21 05:24:15 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-21 05:24:15 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 05:24:27 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8420969631)
+2026-03-21 05:34:31 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-21 05:34:31 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 05:34:43 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8420969631)
+2026-03-21 06:04:40 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 06:04:40 | INFO | aiogram.event | Update id=512630656 is handled. Duration 3657 ms by bot id=8420969631
+2026-03-21 06:06:08 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 06:06:08 | INFO | aiogram.event | Update id=512630657 is handled. Duration 5422 ms by bot id=8420969631
+2026-03-21 06:08:10 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 06:08:10 | INFO | aiogram.event | Update id=512630658 is handled. Duration 4984 ms by bot id=8420969631
+2026-03-21 06:08:43 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 06:09:20 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 06:09:23 | INFO | aiogram.event | Update id=512630659 is handled. Duration 49030 ms by bot id=8420969631
+2026-03-21 06:19:43 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-21 06:19:43 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 06:19:54 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8420969631)
+2026-03-21 08:28:24 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-21 08:28:24 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 08:28:24 | WARNING | apscheduler.executors.default | Run time of job "send_morning_facts_job (trigger: cron[hour='10', minute='0'], next run at: 2026-03-22 10:00:00 MSK)" was missed by 1:28:24.571338
+2026-03-21 08:28:39 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8420969631)
+2026-03-21 08:29:02 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 08:29:02 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 08:42:23 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 08:42:23 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 08:42:23 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 08:42:23 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 08:42:23 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 08:42:27 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 08:42:27 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 08:42:27 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 08:42:28 | INFO | aiogram.event | Update id=512630660 is handled. Duration 469 ms by bot id=8420969631
+2026-03-21 08:42:48 | INFO | aiogram.event | Update id=512630661 is handled. Duration 342 ms by bot id=8420969631
+2026-03-21 08:42:57 | INFO | aiogram.event | Update id=512630662 is handled. Duration 92 ms by bot id=8420969631
+2026-03-21 08:42:59 | INFO | aiogram.event | Update id=512630663 is handled. Duration 157 ms by bot id=8420969631
+2026-03-21 08:43:56 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 08:43:56 | WARNING | src.llm.recipe_service | chat_reply: model returned full recipe despite force_clarification uid=5394291026 rounds=0
+2026-03-21 08:43:56 | INFO | src.llm.recipe_service | chat_reply force_clar uid=5394291026 rounds=0 model_ignored=True final_buttons=3
+2026-03-21 08:43:56 | INFO | aiogram.event | Update id=512630664 is handled. Duration 10359 ms by bot id=8420969631
+2026-03-21 08:44:28 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 08:44:28 | WARNING | src.llm.recipe_service | chat_reply: model returned full recipe despite force_clarification uid=5394291026 rounds=1
+2026-03-21 08:44:28 | INFO | src.llm.recipe_service | chat_reply force_clar uid=5394291026 rounds=1 model_ignored=True final_buttons=3
+2026-03-21 08:44:29 | INFO | aiogram.event | Update id=512630665 is handled. Duration 19547 ms by bot id=8420969631
+2026-03-21 08:44:48 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 08:45:25 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 08:45:27 | INFO | aiogram.event | Update id=512630666 is handled. Duration 51141 ms by bot id=8420969631
+2026-03-21 08:45:31 | INFO | aiogram.event | Update id=512630667 is handled. Duration 109 ms by bot id=8420969631
+2026-03-21 08:45:36 | INFO | aiogram.event | Update id=512630668 is handled. Duration 125 ms by bot id=8420969631
+2026-03-21 08:45:38 | INFO | aiogram.event | Update id=512630669 is handled. Duration 94 ms by bot id=8420969631
+2026-03-21 08:45:40 | INFO | aiogram.event | Update id=512630670 is handled. Duration 266 ms by bot id=8420969631
+2026-03-21 08:45:43 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-21 08:45:43 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8420969631)
+2026-03-21 08:45:58 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-21 08:45:58 | WARNING | aiogram.dispatcher | Sleep for 1.334372 seconds and try again... (tryings = 1, bot id = 8420969631)
+2026-03-21 08:46:29 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-21 08:46:29 | WARNING | aiogram.dispatcher | Sleep for 1.751249 seconds and try again... (tryings = 2, bot id = 8420969631)
+2026-03-21 08:46:41 | INFO | aiogram.dispatcher | Connection established (tryings = 3, bot id = 8420969631)
+2026-03-21 08:46:51 | INFO | aiogram.event | Update id=512630671 is handled. Duration 375 ms by bot id=8420969631
+2026-03-21 08:46:55 | INFO | aiogram.event | Update id=512630672 is handled. Duration 140 ms by bot id=8420969631
+2026-03-21 08:49:58 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 08:49:58 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 08:57:58 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-21 08:57:58 | INFO | apscheduler.scheduler | Added job "send_morning_facts_job" to job store "default"
+2026-03-21 08:57:58 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-21 08:57:58 | INFO | src.scheduler.jobs | APScheduler started (10:00 Europe/Moscow morning facts)
+2026-03-21 08:57:58 | INFO | __main__ | Анастасия запускается (long polling)…
+2026-03-21 08:57:59 | INFO | __main__ | Подключение к Telegram OK, бот: @Cook_qbit_bot
+2026-03-21 08:57:59 | INFO | aiogram.dispatcher | Start polling
+2026-03-21 08:57:59 | INFO | aiogram.dispatcher | Run polling for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
+2026-03-21 09:09:45 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-03-21 09:09:56 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-21 09:10:32 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2026-03-21 09:10:32 | INFO | aiogram.event | Update id=512630674 is handled. Duration 1577 ms by bot id=8420969631
+2026-03-21 09:10:35 | INFO | aiogram.event | Update id=512630673 is handled. Duration 54032 ms by bot id=8420969631
+2026-03-21 09:10:50 | INFO | aiogram.event | Update id=512630675 is handled. Duration 1515 ms by bot id=8420969631
+2026-03-21 09:11:00 | INFO | aiogram.event | Update id=512630676 is handled. Duration 1390 ms by bot id=8420969631
+2026-03-21 09:11:14 | INFO | aiogram.event | Update id=512630677 is handled. Duration 547 ms by bot id=8420969631
+2026-03-21 09:11:19 | INFO | aiogram.event | Update id=512630678 is handled. Duration 218 ms by bot id=8420969631
+2026-03-21 09:11:21 | INFO | aiogram.event | Update id=512630679 is handled. Duration 250 ms by bot id=8420969631
+2026-03-21 09:20:20 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-21 09:20:20 | INFO | aiogram.dispatcher | Polling stopped for bot @Cook_qbit_bot id=8420969631 - 'Cook.qbit'
