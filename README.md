@@ -24,6 +24,22 @@
    docker compose up -d --build
    ```
 
+   **Portainer:** в стеке укажите переменные (`BOT_TOKEN`, `OPENAI_API_KEY`, …) в блоке *Environment variables*. Файл `.env` на сервере не обязателен — в `docker-compose.yml` используется подстановка `${VAR}`, а не `env_file`.
+
+   **Ошибка `Dockerfile: no such file`:** в стеке указан `build: .`, а в каталоге Portainer есть только `docker-compose.yml` — **Dockerfile и код не попали на сервер**. Варианты:
+   - деплой стека **из Git** (репозиторий целиком, с `Dockerfile` в корне);
+   - или **не использовать build**: собрать образ у себя, запушить в registry и задеплоить **[docker-compose.portainer.yml](docker-compose.portainer.yml)** (только `image:` + переменная `BOT_IMAGE=...`) — см. комментарии в начале этого файла.
+
+   **GitHub → Portainer (стек из репозитория):**
+   1. Локально: `git add -A`, `git commit`, создайте репозиторий на GitHub, `git remote add origin …`, `git push -u origin main` (ветка может быть `master` — укажите её в Portainer). **Не коммитьте** `.env` — он в `.gitignore`.
+   2. Portainer → **Stacks** → **Add stack** → способ **Repository**.
+   3. **Repository URL** — HTTPS или SSH клонирования (для приватного репо: в Portainer задайте учётные данные / токен / deploy key).
+   4. **Reference** — ветка (`main` / `master`).
+   5. **Compose path** — `docker-compose.yml` (если файл в корне репозитория).
+   6. В **Environment variables** добавьте `BOT_TOKEN`, `OPENAI_API_KEY` и при необходимости остальные (как в `.env.example`).
+   7. **Deploy**. Portainer клонирует репо, в каталоге появятся `Dockerfile` и код — сборка `build: .` пройдёт.
+   8. Обновление после `git push`: в стеке **Pull and redeploy** (или аналог в вашей версии Portainer).
+
 3. Логи:
 
    ```bash
